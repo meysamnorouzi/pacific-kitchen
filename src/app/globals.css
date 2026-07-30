@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f1eb;
+  --foreground: #141210;
+  --pk-gold: #d4af5b;
+  --pk-brass: #b8923f;
+  --pk-deep: #080807;
+  --pk-ink: #141210;
+  --pk-stone: #e8e2d6;
+  --pk-mist: #f8f5ef;
+  --pk-mute: #5e584f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pk-gold: var(--pk-gold);
+  --color-pk-brass: var(--pk-brass);
+  --color-pk-deep: var(--pk-deep);
+  --color-pk-ink: var(--pk-ink);
+  --color-pk-stone: var(--pk-stone);
+  --color-pk-mist: var(--pk-mist);
+  --color-pk-mute: var(--pk-mute);
+  --font-sans: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f3efe7;
+  color: var(--foreground);
+  font-family: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.font-cta {
+  font-family: var(--font-cormorant), "Cormorant Garamond", ui-serif, Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  line-height: 1.15;
+}
+
+.eyebrow {
+  font-family: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.lead {
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.75;
+  letter-spacing: 0.015em;
+}
+
+::selection {
+  background: rgba(212, 175, 91, 0.3);
+  color: #080807;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 0;
+  background: linear-gradient(135deg, #e4c574 0%, #d4af5b 42%, #b8923f 100%);
+  color: #0a0a0a;
+  padding: 1.05rem 1.85rem;
+  font-family: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    filter 0.35s ease;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.28) inset,
+    0 14px 36px rgba(184, 146, 63, 0.34);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.32) inset,
+    0 18px 42px rgba(184, 146, 63, 0.44);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  border: 1.5px solid rgba(232, 205, 130, 0.75);
+  background: rgba(8, 8, 7, 0.28);
+  color: #fff;
+  padding: 1.05rem 1.85rem;
+  font-family: var(--font-clarity), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(212, 175, 91, 0.16);
+  border-color: #e0c06e;
+  color: #f0d78a;
+  transform: translateY(-1px);
+}
+
+.field {
+  width: 100%;
+  border-radius: 0;
+  border: 1px solid rgba(20, 18, 16, 0.14);
+  background: rgba(255, 255, 255, 0.78);
+  padding: 0.95rem 1.05rem;
+  color: var(--pk-ink);
+  font-size: 0.95rem;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.field:focus {
+  border-color: rgba(212, 175, 91, 0.7);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(212, 175, 91, 0.14);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.reveal-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-zoom {
+  animation: heroZoom 22s ease-out forwards;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 1.05s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.fade-up-delay-1 {
+  animation-delay: 0.16s;
+}
+
+.fade-up-delay-2 {
+  animation-delay: 0.3s;
+}
+
+.fade-up-delay-3 {
+  animation-delay: 0.44s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.marble-veil {
+  pointer-events: none;
+  background-image: url("/brand/marble-tile.jpg");
+  background-size: 520px;
+  background-repeat: repeat;
+  opacity: 0.18;
+  mix-blend-mode: soft-light;
+}
+
+.marble-surface {
+  position: relative;
+  overflow: hidden;
+  background-color: #0a0a0a;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(8, 8, 7, 0.55) 0%,
+      rgba(8, 8, 7, 0.62) 50%,
+      rgba(8, 8, 7, 0.78) 100%
+    ),
+    url("/brand/marble-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.marble-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("/brand/marble-tile.jpg");
+  background-size: 480px;
+  background-repeat: repeat;
+  opacity: 0.22;
+  mix-blend-mode: soft-light;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 91, 0.2) 15%,
+    rgba(212, 175, 91, 0.75) 50%,
+    rgba(212, 175, 91, 0.2) 85%,
+    transparent 100%
+  );
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #f0d78a 0%, #d4af5b 45%, #a88435 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.service-link:hover .service-image {
+  transform: scale(1.06);
+}
+
+.service-image {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-zoom,
+  .fade-up,
+  .reveal {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
