@@ -1,17 +1,55 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond } from "next/font/google";
 import localFont from "next/font/local";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-const display = Cormorant_Garamond({
-  subsets: ["latin"],
+const display = localFont({
+  src: [
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-300-normal.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-300-italic.woff2",
+      weight: "300",
+      style: "italic",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-400-normal.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff2",
+      weight: "400",
+      style: "italic",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-500-normal.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-500-italic.woff2",
+      weight: "500",
+      style: "italic",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-600-normal.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../fonts/cormorant-garamond/cormorant-garamond-latin-600-italic.woff2",
+      weight: "600",
+      style: "italic",
+    },
+  ],
   variable: "--font-cormorant",
   display: "swap",
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
 });
 
 const clarity = localFont({
