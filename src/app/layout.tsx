@@ -105,7 +105,7 @@ export const metadata: Metadata = {
     description: site.description,
     type: "website",
     url: "https://pgllandscaping.ca",
-    images: ["/brand/og-card.png"],
+    images: ["/brand/og-card.jpg"],
   },
 };
 

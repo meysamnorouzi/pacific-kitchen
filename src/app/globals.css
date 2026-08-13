@@ -220,7 +220,7 @@ body {
 
 .marble-veil {
   pointer-events: none;
-  background-image: url("/brand/marble-tile.jpg");
+  background-image: url("/brand/marble-tile.webp");
   background-size: 520px;
   background-repeat: repeat;
   opacity: 0.18;
@@ -238,7 +238,7 @@ body {
       rgba(8, 8, 7, 0.62) 50%,
       rgba(8, 8, 7, 0.78) 100%
     ),
-    url("/brand/marble-banner.jpg");
+    url("/brand/marble-banner.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -249,7 +249,7 @@ body {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background-image: url("/brand/marble-tile.jpg");
+  background-image: url("/brand/marble-tile.webp");
   background-size: 480px;
   background-repeat: repeat;
   opacity: 0.22;

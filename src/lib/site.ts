@@ -32,7 +32,7 @@ export const images = {
   project4: "/images/project-4.jpg",
   project5: "/images/project-5.jpg",
   project6: "/images/project-6.jpg",
-  logoMark: "/brand/logo-mark.png?v=2",
+  logoMark: "/brand/logo-mark.png?v=3",
   logoFull: "/brand/logo-full.png",
 } as const;
 

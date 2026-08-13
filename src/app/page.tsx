@@ -16,10 +16,16 @@ export default function HomePage() {
   return (
     <>
       <section className="relative isolate min-h-[100svh] overflow-hidden">
-        <div
-          className="absolute inset-0 scale-105 bg-cover bg-center hero-zoom"
-          style={{ backgroundImage: `url(${images.hero})`, backgroundPosition: "center 40%" }}
-        />
+        <div className="absolute inset-0 hero-zoom">
+          <Image
+            src={images.hero}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_40%]"
+          />
+        </div>
         <div className="absolute inset-0 bg-gradient-to-b from-pk-deep/70 via-pk-deep/55 to-pk-deep/90" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(212,175,91,0.18),transparent_46%)]" />
 
@@ -72,7 +78,6 @@ export default function HomePage() {
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
-                priority
               />
               <div className="absolute inset-0 bg-gradient-to-t from-pk-deep/75 via-transparent to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white">
