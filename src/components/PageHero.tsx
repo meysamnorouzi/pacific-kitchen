@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 type PageHeroProps = {
@@ -5,6 +6,7 @@ type PageHeroProps = {
   title: string;
   subtitle: string;
   image: string;
+  alt?: string;
   ctaHref?: string;
   ctaLabel?: string;
 };
@@ -14,15 +16,22 @@ export function PageHero({
   title,
   subtitle,
   image,
+  alt = "",
   ctaHref = "/contact",
   ctaLabel = "Get a Free Quote",
 }: PageHeroProps) {
   return (
     <section className="relative isolate min-h-[62vh] overflow-hidden pt-28">
-      <div
-        className="absolute inset-0 scale-105 bg-cover bg-center hero-zoom"
-        style={{ backgroundImage: `url(${image})` }}
-      />
+      <div className="absolute inset-0 hero-zoom">
+        <Image
+          src={image}
+          alt={alt}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+      </div>
       <div className="absolute inset-0 bg-gradient-to-r from-pk-deep/95 via-pk-deep/78 to-pk-deep/45" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_72%_28%,rgba(212,175,91,0.2),transparent_44%)]" />
 

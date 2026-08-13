@@ -1,13 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
 export function CtaBand() {
   return (
     <section className="relative isolate overflow-hidden py-28 text-white md:py-36">
-      <div
-        className="absolute inset-0 scale-105 bg-cover bg-center"
-        style={{ backgroundImage: 'url("/brand/cta-banner.jpg")' }}
-      />
+      <div className="absolute inset-0 scale-105">
+        <Image
+          src="/brand/cta-banner.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+      </div>
       <div className="absolute inset-0 bg-pk-deep/84" />
       <div className="absolute inset-0 bg-gradient-to-b from-pk-deep/70 via-pk-deep/60 to-pk-deep/90" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(212,175,91,0.12),transparent_50%)]" />
